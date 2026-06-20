@@ -1,0 +1,153 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    background-color: white;
+}
+
+.contenedor{
+    width: 650px;
+    height: 650px;
+    background: whitesmoke;
+    margin: 100px auto;
+    margin-top: 3em;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: repeat(4,1fr);
+    gap: 10px;
+    grid-template-areas: 
+        "foto-1 foto-5 foto-9 foto-21"
+        "foto-4 foto-8 foto-18 foto-11"
+        "foto-2 foto-20 foto-17 foto-22"
+        "foto-3 foto-14 foto-10 foto-16"
+        "foto-6 foto-7 foto-13 foto-23"
+        "foto-15 foto-12 foto-19"
+
+    ;
+}
+
+.foto{
+    background-color: white;
+}
+
+.foto-1{
+    grid-area: foto-1;
+    background-image: url(img/foto-1.jpeg);
+    background-size: contain;
+    background-position: center;
+}
+
+.foto-2{
+    grid-area: foto-2;
+    background-size: cover;
+    background-position: center;
+    
+}
+.foto-3{
+    grid-area: foto-3;
+    background-size: cover;
+    background-position: center;
+}
+.foto-4{
+    grid-area: foto-4;
+    background-size: cover;
+    background-position: center;
+}
+.foto-5{
+    grid-area: foto-5;
+    background-size: cover;
+    background-position: center;
+}
+.foto-6{
+    grid-area: foto-6;
+    background-size: cover;
+    background-position: center;
+}
+.foto-7{
+    grid-area: foto-7;
+    background-size: cover;
+    background-position: center;
+}
+.foto-8{
+    grid-area: foto-8;
+    background-size: cover;
+    background-position: center;
+}
+.foto-9{
+    grid-area: foto-9;
+    background-size: cover;
+    background-position: center;
+}
+.foto-10{
+    grid-area: foto-10;
+    background-size: cover;
+    background-position: center;
+}
+.foto-11{
+    grid-area: foto-11;
+    background-size: cover;
+    background-position: center;
+}
+.foto-12{
+    grid-area: foto-12;
+    background-size: cover;
+    background-position: center;
+}
+.foto-13{
+    grid-area: foto-13;
+    background-size: cover;
+    background-position: center;
+}
+.foto-14{
+    grid-area: foto-14;
+    background-size: cover;
+    background-position: center;
+}
+.foto-15{
+    grid-area: foto-15;
+    background-size: cover;
+    background-position: center;
+}
+.foto-16{
+    grid-area: foto-16;
+    background-size: cover;
+    background-position: center;
+}
+.foto-17{
+    grid-area: foto-17;
+    background-size: cover;
+    background-position: center;
+}
+.foto-18{
+    grid-area: foto-18;
+    background-size: cover;
+    background-position: center;
+}
+.foto-19{
+    grid-area: foto-19;
+    background-size: cover;
+    background-position: center;
+}
+.foto-20{
+    grid-area: foto-20;
+    background-size: cover;
+    background-position: center;
+}
+.foto-21{
+    grid-area: foto-21;
+    background-size: cover;
+    background-position: center;
+}
+.foto-22{
+    grid-area: foto-22;
+    background-size: cover;
+    background-position: center;
+}
+.foto-23{
+    grid-area: foto-23;
+    background-size: cover;
+    background-position: center;
+}
+
